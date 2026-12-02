@@ -1,0 +1,7 @@
+interface:
+  display_name: "虚拟资料 PPT 商品工作流"
+  short_description: "虚拟资料PPT生产、配套视频提示词与商品发布工作流"
+  default_prompt: "使用 $virtual-materials-ppt-workflow 为一个新的虚拟资料 PPT 商品建立完整生产与发布项目。"
+  brand_color: "#F05A47"
+policy:
+  allow_implicit_invocation: true
